@@ -1,6 +1,6 @@
 *{box-sizing:border-box}
-/* Apple-like neutral base with one warm clay accent; dark only */
-:root{--bg:#141413;--surface:#1f1f1e;--text:#f5f5f7;--muted:#a1a1a6;--line:#2e2e2c;--navy:#e08a68;--accent-hover:#eba083;--on-accent:#141413;--shadow:none;--header:rgba(20,20,19,.8);color-scheme:dark}
+/* Warm neutral base with one teal accent; dark only */
+:root{--bg:#141413;--surface:#23211e;--text:#f3f1ec;--muted:#b5aea2;--line:#403c36;--rule:#6b655b;--navy:#5fb3a1;--accent-hover:#7cc4b4;--on-accent:#141413;--shadow:none;--header:rgba(20,20,19,.82);color-scheme:dark}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,h3{letter-spacing:-.02em;font-weight:650}
@@ -100,3 +100,16 @@ main>p,main>section>p,.lead,.hero p:not(.btns){max-width:68ch}
 .dot[aria-current=true]{background:var(--navy)}
 .car-links{margin-top:.75rem}
 .car-link[hidden]{display:none}
+
+/* Accent only on buttons, the active page and the signature; in-text links white and underlined */
+main a:not(.btn):not(.car-btn),footer.site a{color:var(--text);text-decoration:underline;text-decoration-color:rgba(243,241,236,.4);text-underline-offset:3px;text-decoration-thickness:1px}
+main a:not(.btn):not(.car-btn):hover,footer.site a:hover{text-decoration-color:var(--text)}
+nav a:hover{color:var(--text);text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--line)}
+nav a[aria-current=page]:hover{color:var(--navy);text-decoration-color:currentColor}
+.btn{color:var(--text)}
+.btn.primary,.btn.primary:hover{color:var(--on-accent)}
+.car-btn:hover{color:var(--text)}
+.card .tag{color:var(--muted)}
+.feat{border-left-color:var(--rule)}
+.snap .f{background:var(--muted)}
+.photo{box-shadow:0 0 0 4px var(--bg),0 0 0 6px var(--navy)}
