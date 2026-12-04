@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="../style.css?v=15">
 <style>
 html,body{margin:0;background:transparent}
-.anim{--sand:#d9c3a0;--grey:#8a8a8f;--card:#262624;--serif:"Source Serif 4",Georgia,"Times New Roman",serif;container-type:inline-size;position:relative;aspect-ratio:16/9;max-width:100%;margin:0 auto;overflow:hidden;border-radius:18px;border:1px solid var(--line);background:var(--surface);color:var(--text);box-shadow:var(--shadow);font-size:1.9cqw;line-height:1.35}
+.anim{--sand:#d9c3a0;--grey:#7a7369;--c1:#2eb5a4;--c2:#e87652;--c3:#697eda;--c4:#c55069;--c5:#ca932e;--card:#262624;--serif:"Source Serif 4",Georgia,"Times New Roman",serif;container-type:inline-size;position:relative;aspect-ratio:16/9;max-width:100%;margin:0 auto;overflow:hidden;border-radius:18px;border:1px solid var(--line);background:var(--surface);color:var(--text);box-shadow:var(--shadow);font-size:1.9cqw;line-height:1.35}
 .anim *{box-sizing:border-box}
 .anim .s{position:absolute;inset:0;display:flex;flex-direction:column;padding:4.6cqw 6cqw 7.4cqw;opacity:0;animation:show var(--len) linear 1 both;animation-delay:var(--s)}
 .anim .s.last{animation:show-last 1s linear 1 both;animation-delay:var(--s)}
@@ -47,7 +47,7 @@ html,body{margin:0;background:transparent}
 .anim .bars .lb{color:var(--muted);text-align:right;white-space:nowrap}
 .anim .bars .tr{display:flex;align-items:center;gap:1cqw}
 .anim .bars .br{height:2.4cqw;border-radius:.3cqw;background:var(--grey);transform-origin:left;animation:grow 1s ease-out 1 both;animation-delay:calc(var(--s) + var(--d,.4s))}
-.anim .bars .br.c{background:var(--navy)}
+.anim .bars .br.c{background:var(--c1)}.anim .bars .br.c2{background:var(--c2)}.anim .bars .br.c1s{background:var(--c1);opacity:.5}.anim .bars .br.c2s{background:var(--c2);opacity:.5}
 .anim .bars .v{font-weight:700;white-space:nowrap}
 /* timeline */
 .anim .tl{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;margin:1cqw 0 3cqw;padding-top:2.6cqw}
@@ -98,7 +98,7 @@ html,body{margin:0;background:transparent}
 
 <!-- 1 Title -->
 <div class="s" style="--s:0s;--len:7s;justify-content:center">
-<svg class="deco b" style="--d:.2s" viewBox="0 0 300 160" aria-hidden="true"><path d="M0 40 L60 52 L120 64 L160 74" class="ln" stroke="var(--line)" stroke-width="2"/><path class="ln dr" pathLength="1" style="--d:.8s" stroke="var(--navy)" d="M160 74 C190 84 220 96 250 104 S290 116 300 120"/><path class="ln" stroke="var(--grey)" stroke-dasharray="4 5" stroke-width="2" d="M160 74 L300 100"/><line x1="160" y1="10" x2="160" y2="150" stroke="var(--line)" stroke-dasharray="3 4"/></svg>
+<svg class="deco b" style="--d:.2s" viewBox="0 0 300 160" aria-hidden="true"><path d="M0 40 L60 52 L120 64 L160 74" class="ln" stroke="var(--line)" stroke-width="2"/><path class="ln dr" pathLength="1" style="--d:.8s" stroke="var(--c1)" d="M160 74 C190 84 220 96 250 104 S290 116 300 120"/><path class="ln" stroke="var(--grey)" stroke-dasharray="4 5" stroke-width="2" d="M160 74 L300 100"/><line x1="160" y1="10" x2="160" y2="150" stroke="var(--line)" stroke-dasharray="3 4"/></svg>
 <p class="k b" style="--d:.2s">AER: Insights · 2021</p>
 <p class="ttl b" style="--d:.5s">News Uncertainty in Brexit United Kingdom</p>
 <hr class="rule b" style="--d:1s">
@@ -116,7 +116,7 @@ html,body{margin:0;background:transparent}
 <p class="p b" style="--d:3.4s"><strong>Instead,</strong> output, employment and capital slowly fell below their pre-referendum trend.</p>
 </div>
 <div class="b" style="--d:3.4s;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center">
-<div class="fig" style="--h:31cqw;--r:0.8402"><div class="im"><img src="img/brexit-fig1-output.png?v=3" width="468" height="557" alt="Figure 1: UK real GDP per capita drifts below its pre-referendum trend after 2016"><span class="gap b" style="--d:5s;left:94.9%;top:12.1%;height:5.0%;width:3.3%"></span></div></div>
+<div class="fig" style="--h:31cqw;--r:0.8402"><div class="im"><img src="img/brexit-fig1-output.png?v=4" width="468" height="557" alt="Figure 1: UK real GDP per capita drifts below its pre-referendum trend after 2016"><span class="gap b" style="--d:5s;left:94.9%;top:12.1%;height:5.0%;width:3.3%"></span></div></div>
 <p class="cap">UK real GDP per capita (log) and its pre-referendum trend · Figure 1</p>
 </div>
 </div>
@@ -128,8 +128,8 @@ html,body{margin:0;background:transparent}
 <p class="h" style="margin-bottom:.8cqw">Does uncertainty matter for <em>the business cycle?</em></p>
 <p class="cite b" style="--d:1.2s;margin-bottom:2cqw">Theory points to two very different paths</p>
 <div class="cards" style="width:84%;text-align:left">
-<div class="card b" style="--d:2.2s"><h3>Uncertainty shock</h3><p>Volatility about today's fundamentals. Firms pause, then catch up: a sharp, short-lived V (Bloom 2009).</p><svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path class="ln dr" pathLength="1" style="--d:2.8s" stroke="var(--grey)" d="M4 8 L60 8 L90 34 L120 10 L196 8"/></svg></div>
-<div class="card b" style="--d:3.6s"><h3 style="color:var(--navy)">News uncertainty</h3><p>Uncertainty about fundamentals years ahead. Brexit changes them only once it happens.</p><svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path class="ln dr" pathLength="1" style="--d:4.2s" stroke="var(--navy)" d="M4 8 L60 8 C100 14 140 24 196 32"/></svg></div>
+<div class="card b" style="--d:2.2s"><h3>Uncertainty shock</h3><p>Volatility about today's fundamentals. Firms pause, then catch up: a sharp, short-lived V (Bloom 2009).</p><svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path class="ln dr" pathLength="1" style="--d:2.8s" stroke="var(--c2)" d="M4 8 L60 8 L90 34 L120 10 L196 8"/></svg></div>
+<div class="card b" style="--d:3.6s"><h3 style="color:var(--navy)">News uncertainty</h3><p>Uncertainty about fundamentals years ahead. Brexit changes them only once it happens.</p><svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path class="ln dr" pathLength="1" style="--d:4.2s" stroke="var(--c1)" d="M4 8 L60 8 C100 14 140 24 196 32"/></svg></div>
 </div>
 <p class="it b" style="--d:6.4s;margin-top:2.4cqw">So which kind of uncertainty was Brexit?</p>
 </div>
@@ -157,11 +157,11 @@ html,body{margin:0;background:transparent}
 <div class="row" style="grid-template-columns:1.25fr 1fr">
 <div>
 <div class="bars b" style="--d:.4s">
-<span class="lb">Cut of 10% or more</span><span class="tr"><span class="br c" style="--d:.8s;width:47%"></span><span class="v">17.5</span></span>
-<span class="lb">Cut of less than 10%</span><span class="tr"><span class="br c" style="--d:1.1s;width:74%"></span><span class="v">27.6</span></span>
+<span class="lb">Cut of 10% or more</span><span class="tr"><span class="br c2" style="--d:.8s;width:47%"></span><span class="v">17.5</span></span>
+<span class="lb">Cut of less than 10%</span><span class="tr"><span class="br c2" style="--d:1.1s;width:74%"></span><span class="v">27.6</span></span>
 <span class="lb">Little difference</span><span class="tr"><span class="br" style="--d:1.4s;width:100%"></span><span class="v">37.2</span></span>
-<span class="lb">Rise of less than 10%</span><span class="tr"><span class="br" style="--d:1.7s;width:33%"></span><span class="v">12.3</span></span>
-<span class="lb">Rise of 10% or more</span><span class="tr"><span class="br" style="--d:2s;width:15%"></span><span class="v">5.4</span></span>
+<span class="lb">Rise of less than 10%</span><span class="tr"><span class="br c" style="--d:1.7s;width:33%"></span><span class="v">12.3</span></span>
+<span class="lb">Rise of 10% or more</span><span class="tr"><span class="br c" style="--d:2s;width:15%"></span><span class="v">5.4</span></span>
 </div>
 <p class="cap" style="text-align:left;margin-top:1.4cqw">Average probability firms attach to each effect of Brexit on their sales, % · Table 1</p>
 </div>
@@ -208,7 +208,7 @@ html,body{margin:0;background:transparent}
 <p class="h">The news alone explains the slowdown</p>
 <div class="row fr">
 <div class="b" style="--d:.6s;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center">
-<div class="fig" style="--h:33cqw;--r:0.8010"><div class="im"><img src="img/brexit-fig2-output.png?v=3" width="475" height="593" alt="Figure 2: model output response falls to about minus 1 percent by 2018, tracking the data"><span class="gap b" style="--d:3.4s;left:97.7%;top:23.9%;height:59.5%;width:3.2%"></span></div></div>
+<div class="fig" style="--h:33cqw;--r:0.8010"><div class="im"><img src="img/brexit-fig2-output.png?v=4" width="475" height="593" alt="Figure 2: model output response falls to about minus 1 percent by 2018, tracking the data"><span class="gap b" style="--d:3.4s;left:97.7%;top:23.9%;height:59.5%;width:3.2%"></span></div></div>
 <p class="cap">Output, % deviation from trend: model vs data · Figure 2</p>
 </div>
 <div>
@@ -226,9 +226,9 @@ html,body{margin:0;background:transparent}
 <p class="k">What drives it</p>
 <p class="h">Bad news, not just uncertainty, drives the fall</p>
 <div class="bars" style="grid-template-columns:auto 1fr;margin-top:1cqw;font-size:1.75cqw">
-<span class="lb b" style="--d:.8s">Baseline</span><span class="tr b" style="--d:.8s"><span class="br c" style="--d:1.2s;width:70%;height:3.4cqw"></span><span class="v" style="color:var(--navy)">−1.8%</span></span>
-<span class="lb b" style="--d:2.8s">Uncertainty only<br><span class="cite">mean news set to zero</span></span><span class="tr b" style="--d:2.8s"><span class="br" style="--d:3.2s;width:27%;height:3.4cqw"></span><span class="v">−0.7%</span></span>
-<span class="lb b" style="--d:4.8s">Bad news only<br><span class="cite">uncertainty removed</span></span><span class="tr b" style="--d:4.8s"><span class="br" style="--d:5.2s;width:70%;height:3.4cqw;background:repeating-linear-gradient(135deg,var(--navy) 0 .5cqw,transparent .5cqw 1cqw);border:1px solid var(--navy)"></span><span class="v mu">virtually identical</span></span>
+<span class="lb b" style="--d:.8s">Baseline</span><span class="tr b" style="--d:.8s"><span class="br c" style="--d:1.2s;width:70%;height:3.4cqw"></span><span class="v" style="color:var(--c1)">−1.8%</span></span>
+<span class="lb b" style="--d:2.8s">Uncertainty only<br><span class="cite">mean news set to zero</span></span><span class="tr b" style="--d:2.8s"><span class="br c2" style="--d:3.2s;width:27%;height:3.4cqw"></span><span class="v">−0.7%</span></span>
+<span class="lb b" style="--d:4.8s">Bad news only<br><span class="cite">uncertainty removed</span></span><span class="tr b" style="--d:4.8s"><span class="br" style="--d:5.2s;width:70%;height:3.4cqw;background:repeating-linear-gradient(135deg,var(--c1) 0 .5cqw,transparent .5cqw 1cqw);border:1px solid var(--c1)"></span><span class="v mu">virtually identical</span></span>
 </div>
 <p class="cap" style="text-align:left;margin-top:1.4cqw">Cumulative fall in output by end-2018, model · Figure 3</p>
 <p class="it b" style="--d:7s;margin-top:1.8cqw">Firms expected to shrink either way, so they began cutting capital straight away.</p>
@@ -240,8 +240,8 @@ html,body{margin:0;background:transparent}
 <p class="h">A shorter expected wait does more damage</p>
 <div class="row fr">
 <div class="b" style="--d:.6s;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center">
-<div class="fig" style="--h:28cqw;--r:0.8542"><div class="im"><img src="img/brexit-fig3-output.png?v=3" width="463" height="542" alt="Figure 3: output falls further when negotiations are expected to last one year"><span class="gap b" style="--d:3.4s;left:98.0%;top:46.9%;height:28.9%;width:3.3%"></span></div></div>
-<div class="leg"><span><i style="background:#1f8a4c"></i>One-year expected duration</span><span><i style="background:#c8c8c8"></i>Baseline</span><span><i style="background:#f5a623"></i>Mean news set to zero</span></div>
+<div class="fig" style="--h:28cqw;--r:0.8542"><div class="im"><img src="img/brexit-fig3-output.png?v=4" width="463" height="542" alt="Figure 3: output falls further when negotiations are expected to last one year"><span class="gap b" style="--d:3.4s;left:98.0%;top:46.9%;height:28.9%;width:3.3%"></span></div></div>
+<div class="leg"><span><i style="background:var(--c3)"></i>One-year expected duration</span><span><i style="background:var(--c1)"></i>Baseline</span><span><i style="background:var(--c2)"></i>Mean news set to zero</span></div>
 </div>
 <div>
 <p class="big b" style="--d:2s">−3.8%</p>

@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="../style.css?v=15">
 <style>
 html,body{margin:0;background:transparent}
-.anim{--sand:#d9c3a0;--grey:#8a8a8f;--card:#262624;--serif:"Source Serif 4",Georgia,"Times New Roman",serif;container-type:inline-size;position:relative;aspect-ratio:16/9;max-width:100%;margin:0 auto;overflow:hidden;border-radius:18px;border:1px solid var(--line);background:var(--surface);color:var(--text);box-shadow:var(--shadow);font-size:1.9cqw;line-height:1.35}
+.anim{--sand:#d9c3a0;--grey:#7a7369;--c1:#2eb5a4;--c2:#e87652;--c3:#697eda;--c4:#c55069;--c5:#ca932e;--card:#262624;--serif:"Source Serif 4",Georgia,"Times New Roman",serif;container-type:inline-size;position:relative;aspect-ratio:16/9;max-width:100%;margin:0 auto;overflow:hidden;border-radius:18px;border:1px solid var(--line);background:var(--surface);color:var(--text);box-shadow:var(--shadow);font-size:1.9cqw;line-height:1.35}
 .anim *{box-sizing:border-box}
 .anim .s{position:absolute;inset:0;display:flex;flex-direction:column;padding:4.6cqw 6cqw 7.4cqw;opacity:0;animation:show var(--len) linear 1 both;animation-delay:var(--s)}
 .anim .s.last{animation:show-last 1s linear 1 both;animation-delay:var(--s)}
@@ -47,7 +47,7 @@ html,body{margin:0;background:transparent}
 .anim .bars .lb{color:var(--muted);text-align:right;white-space:nowrap}
 .anim .bars .tr{display:flex;align-items:center;gap:1cqw}
 .anim .bars .br{height:2.4cqw;border-radius:.3cqw;background:var(--grey);transform-origin:left;animation:grow 1s ease-out 1 both;animation-delay:calc(var(--s) + var(--d,.4s))}
-.anim .bars .br.c{background:var(--navy)}
+.anim .bars .br.c{background:var(--c1)}.anim .bars .br.c2{background:var(--c2)}.anim .bars .br.c1s{background:var(--c1);opacity:.5}.anim .bars .br.c2s{background:var(--c2);opacity:.5}
 .anim .bars .v{font-weight:700;white-space:nowrap}
 /* timeline */
 .anim .tl{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;margin:1cqw 0 3cqw;padding-top:2.6cqw}
@@ -98,7 +98,7 @@ html,body{margin:0;background:transparent}
 
 <!-- 1 Title -->
 <div class="s" style="--s:0s;--len:7s;justify-content:center">
-<svg class="deco b" style="--d:.2s;top:auto;bottom:9cqw;width:30cqw" viewBox="0 0 300 160" aria-hidden="true"><path d="M0 70 L60 62 L120 54 L160 48" class="ln" stroke="var(--line)" stroke-width="2"/><path class="ln" stroke="var(--grey)" stroke-dasharray="4 5" stroke-width="2" d="M160 48 L300 28"/><path class="ln dr" pathLength="1" style="--d:.8s" stroke="var(--navy)" d="M160 48 C175 62 185 72 200 70 S260 54 300 48"/><line x1="160" y1="10" x2="160" y2="150" stroke="var(--line)" stroke-dasharray="3 4"/></svg>
+<svg class="deco b" style="--d:.2s;top:auto;bottom:9cqw;width:30cqw" viewBox="0 0 300 160" aria-hidden="true"><path d="M0 70 L60 62 L120 54 L160 48" class="ln" stroke="var(--line)" stroke-width="2"/><path class="ln" stroke="var(--grey)" stroke-dasharray="4 5" stroke-width="2" d="M160 48 L300 28"/><path class="ln dr" pathLength="1" style="--d:.8s" stroke="var(--c1)" d="M160 48 C175 62 185 72 200 70 S260 54 300 48"/><line x1="160" y1="10" x2="160" y2="150" stroke="var(--line)" stroke-dasharray="3 4"/></svg>
 <p class="k b" style="--d:.2s">QMUL Working Paper · 2020</p>
 <p class="ttl b" style="--d:.5s">Uncertainty, Intangible Capital and Productivity Dynamics</p>
 <hr class="rule b" style="--d:1s">
@@ -116,7 +116,7 @@ html,body{margin:0;background:transparent}
 <p class="p b" style="--d:3.4s"><strong>Since then,</strong> productivity growth has stayed weak, and intangible investment collapsed by over 60%. <span class="cite">(McGrattan 2017)</span></p>
 </div>
 <div class="b" style="--d:2s;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center">
-<div class="fig" style="--h:25cqw;--r:1.7278"><div class="im"><img src="img/intang-fig1.png?v=1" width="1111" height="643" alt="Figure 1: the Jurado et al. uncertainty index spikes in 2008 while five-year average TFP growth stays low afterwards"></div></div>
+<div class="fig" style="--h:25cqw;--r:1.7278"><div class="im"><img src="img/intang-fig1.png?v=2" width="1111" height="643" alt="Figure 1: the Jurado et al. uncertainty index spikes in 2008 while five-year average TFP growth stays low afterwards"></div></div>
 <p class="cap">Uncertainty index (blue) and TFP growth, 5-year average (red), US · Figure 1</p>
 </div>
 </div>
@@ -128,8 +128,8 @@ html,body{margin:0;background:transparent}
 <p class="h" style="margin-bottom:.8cqw">Can a temporary rise in uncertainty slow growth <em>for good?</em></p>
 <p class="cite b" style="--d:1.2s;margin-bottom:2cqw">Theory points to two very different paths</p>
 <div class="cards" style="width:84%;text-align:left">
-<div class="card b" style="--d:2.2s"><h3>Standard view</h3><p>Firms wait, then catch up: a short bust followed by a rebound (Bloom 2009).</p><svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path class="ln dr" pathLength="1" style="--d:2.8s" stroke="var(--grey)" d="M4 14 L60 14 L85 34 L120 6 L150 12 L196 14"/></svg></div>
-<div class="card b" style="--d:3.6s"><h3 style="color:var(--navy)">This paper</h3><p>Waiting cuts investment in intangibles, the engine of growth, so output never makes up the lost ground.</p><svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path class="ln" stroke="var(--line)" stroke-dasharray="4 5" stroke-width="2" d="M60 14 L196 14"/><path class="ln dr" pathLength="1" style="--d:4.2s" stroke="var(--navy)" d="M4 14 L60 14 C80 30 100 32 130 30 L196 30"/></svg></div>
+<div class="card b" style="--d:2.2s"><h3>Standard view</h3><p>Firms wait, then catch up: a short bust followed by a rebound (Bloom 2009).</p><svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path class="ln dr" pathLength="1" style="--d:2.8s" stroke="var(--c2)" d="M4 14 L60 14 L85 34 L120 6 L150 12 L196 14"/></svg></div>
+<div class="card b" style="--d:3.6s"><h3 style="color:var(--navy)">This paper</h3><p>Waiting cuts investment in intangibles, the engine of growth, so output never makes up the lost ground.</p><svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path class="ln" stroke="var(--line)" stroke-dasharray="4 5" stroke-width="2" d="M60 14 L196 14"/><path class="ln dr" pathLength="1" style="--d:4.2s" stroke="var(--c1)" d="M4 14 L60 14 C80 30 100 32 130 30 L196 30"/></svg></div>
 </div>
 <p class="it b" style="--d:6.4s;margin-top:2.4cqw">Did uncertainty hold back the recovery from the Great Recession?</p>
 </div>
@@ -189,7 +189,7 @@ html,body{margin:0;background:transparent}
 <p class="h">The standard shock gives a bust, then a boom</p>
 <div class="row fr">
 <div class="b" style="--d:.6s;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center">
-<div class="fig" style="--h:22cqw;--r:2.1424"><div class="im"><img src="img/intang-fig3-y-tfp.png?v=1" width="707" height="330" alt="Figure 3: after a standard uncertainty shock, output and TFP dip and then rise above their path, ending about 0.6 percent higher"><span class="gap b" style="--d:3s;left:99%;top:34.5%;height:42.1%;width:2.6%"></span></div></div>
+<div class="fig" style="--h:22cqw;--r:2.1424"><div class="im"><img src="img/intang-fig3-y-tfp.png?v=2" width="707" height="330" alt="Figure 3: after a standard uncertainty shock, output and TFP dip and then rise above their path, ending about 0.6 percent higher"><span class="gap b" style="--d:3s;left:99%;top:34.5%;height:42.1%;width:2.6%"></span></div></div>
 <p class="cap">Output and TFP, % deviation, red: baseline model · Figure 3</p>
 </div>
 <div>
@@ -206,7 +206,7 @@ html,body{margin:0;background:transparent}
 <p class="h">Firms expected far more risk than they faced</p>
 <div class="row fr">
 <div class="b" style="--d:.6s;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center">
-<div class="fig" style="--h:26cqw;--r:1.4338"><div class="im"><img src="img/intang-fig5.png?v=1" width="1180" height="823" alt="Figure 5: from 2007 to 2009 the dispersion of analysts' earnings forecasts more than triples while the dispersion of realised earnings rises by about a third"><span class="gap b" style="--d:3.4s;left:98.3%;top:3.3%;height:65.4%;width:2.4%"></span></div></div>
+<div class="fig" style="--h:26cqw;--r:1.4338"><div class="im"><img src="img/intang-fig5.png?v=2" width="1180" height="823" alt="Figure 5: from 2007 to 2009 the dispersion of analysts' earnings forecasts more than triples while the dispersion of realised earnings rises by about a third"><span class="gap b" style="--d:3.4s;left:98.3%;top:3.3%;height:65.4%;width:2.4%"></span></div></div>
 <p class="cap">Dispersion of earnings forecasts (solid) and realised earnings (dashed), 2007 = 100 · Figure 5</p>
 </div>
 <div>
@@ -225,7 +225,7 @@ html,body{margin:0;background:transparent}
 <p class="h">Uncertainty leaves a permanent scar</p>
 <div class="row fr">
 <div class="b" style="--d:.6s;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center">
-<div class="fig" style="--h:23cqw;--r:2"><div class="im"><img src="img/intang-fig6-y-ix.png?v=1" width="910" height="455" alt="Figure 6: when firms expect more risk than they face, intangible investment falls about 30 percent on impact and output settles about 1 percent below its path"><span class="gap b" style="--d:3.4s;left:47.9%;top:48.6%;height:12.5%;width:1.8%"></span></div></div>
+<div class="fig" style="--h:23cqw;--r:2"><div class="im"><img src="img/intang-fig6-y-ix.png?v=2" width="910" height="455" alt="Figure 6: when firms expect more risk than they face, intangible investment falls about 30 percent on impact and output settles about 1 percent below its path"><span class="gap b" style="--d:3.4s;left:47.9%;top:48.6%;height:12.5%;width:1.8%"></span></div></div>
 <p class="cap">Output (Y) and intangible investment (I<sub>X</sub>), % deviation, red: baseline · Figure 6</p>
 </div>
 <div>
@@ -244,7 +244,7 @@ html,body{margin:0;background:transparent}
 <p class="h">More firms freeze investment, and growth slows</p>
 <div class="row fr">
 <div class="b" style="--d:.6s;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center">
-<div class="fig" style="--h:22cqw;--r:2.1213"><div class="im"><img src="img/intang-fig6-g-inact.png?v=1" width="927" height="437" alt="Figure 6: the share of inactive firms jumps about 4 percentage points and productivity growth dips before slowly recovering"></div></div>
+<div class="fig" style="--h:22cqw;--r:2.1213"><div class="im"><img src="img/intang-fig6-g-inact.png?v=2" width="927" height="437" alt="Figure 6: the share of inactive firms jumps about 4 percentage points and productivity growth dips before slowly recovering"></div></div>
 <p class="cap">Productivity growth (g) and share of inactive firms, p.p. deviation · Figure 6</p>
 </div>
 <div>

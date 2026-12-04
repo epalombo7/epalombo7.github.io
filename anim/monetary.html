@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="../style.css?v=15">
 <style>
 html,body{margin:0;background:transparent}
-.anim{--sand:#d9c3a0;--grey:#8a8a8f;--card:#262624;--serif:"Source Serif 4",Georgia,"Times New Roman",serif;container-type:inline-size;position:relative;aspect-ratio:16/9;max-width:100%;margin:0 auto;overflow:hidden;border-radius:18px;border:1px solid var(--line);background:var(--surface);color:var(--text);box-shadow:var(--shadow);font-size:1.9cqw;line-height:1.35}
+.anim{--sand:#d9c3a0;--grey:#7a7369;--c1:#2eb5a4;--c2:#e87652;--c3:#697eda;--c4:#c55069;--c5:#ca932e;--card:#262624;--serif:"Source Serif 4",Georgia,"Times New Roman",serif;container-type:inline-size;position:relative;aspect-ratio:16/9;max-width:100%;margin:0 auto;overflow:hidden;border-radius:18px;border:1px solid var(--line);background:var(--surface);color:var(--text);box-shadow:var(--shadow);font-size:1.9cqw;line-height:1.35}
 .anim *{box-sizing:border-box}
 .anim .s{position:absolute;inset:0;display:flex;flex-direction:column;padding:4.6cqw 6cqw 7.4cqw;opacity:0;animation:show var(--len) linear 1 both;animation-delay:var(--s)}
 .anim .s.last{animation:show-last 1s linear 1 both;animation-delay:var(--s)}
@@ -47,7 +47,7 @@ html,body{margin:0;background:transparent}
 .anim .bars .lb{color:var(--muted);text-align:right;white-space:nowrap}
 .anim .bars .tr{display:flex;align-items:center;gap:1cqw}
 .anim .bars .br{height:2.4cqw;border-radius:.3cqw;background:var(--grey);transform-origin:left;animation:grow 1s ease-out 1 both;animation-delay:calc(var(--s) + var(--d,.4s))}
-.anim .bars .br.c{background:var(--navy)}
+.anim .bars .br.c{background:var(--c1)}.anim .bars .br.c2{background:var(--c2)}.anim .bars .br.c1s{background:var(--c1);opacity:.5}.anim .bars .br.c2s{background:var(--c2);opacity:.5}
 .anim .bars .v{font-weight:700;white-space:nowrap}
 /* timeline */
 .anim .tl{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;margin:1cqw 0 3cqw;padding-top:2.6cqw}
@@ -98,7 +98,7 @@ html,body{margin:0;background:transparent}
 
 <!-- 1 Title -->
 <div class="s" style="--s:0s;--len:7s;justify-content:center">
-<svg class="deco b" style="--d:.2s;top:auto;bottom:9cqw;width:30cqw" viewBox="0 0 300 160" aria-hidden="true"><path d="M0 120 L80 118 L120 116" class="ln" stroke="var(--line)" stroke-width="2"/><path class="ln dr" pathLength="1" style="--d:.8s" stroke="var(--navy)" d="M120 116 C140 110 150 30 170 26 S200 90 230 108 S280 116 300 117"/><line x1="160" y1="10" x2="160" y2="150" stroke="var(--line)" stroke-dasharray="3 4"/></svg>
+<svg class="deco b" style="--d:.2s;top:auto;bottom:9cqw;width:30cqw" viewBox="0 0 300 160" aria-hidden="true"><path d="M0 120 L80 118 L120 116" class="ln" stroke="var(--line)" stroke-width="2"/><path class="ln dr" pathLength="1" style="--d:.8s" stroke="var(--c1)" d="M120 116 C140 110 150 30 170 26 S200 90 230 108 S280 116 300 117"/><line x1="160" y1="10" x2="160" y2="150" stroke="var(--line)" stroke-dasharray="3 4"/></svg>
 <p class="k b" style="--d:.2s">QMUL Working Paper · 2020</p>
 <p class="ttl b" style="--d:.5s">Unconventional Monetary Policy, Leverage and Default Dynamics</p>
 <hr class="rule b" style="--d:1s">
@@ -116,7 +116,7 @@ html,body{margin:0;background:transparent}
 <p class="p b" style="--d:3.4s"><strong>Then came</strong> the deepest US recession since 1929: output fell by 5% and investment by 30%.</p>
 </div>
 <div class="b" style="--d:2s;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center">
-<div class="fig" style="--h:22cqw;--r:1.8562"><div class="im"><img src="img/monet-fig1.png?v=1" width="1175" height="633" alt="Figure 1: US banks' net loan charge-off rate peaks above 3 percent in 2009-2010, far above its usual level near 1 percent"></div></div>
+<div class="fig" style="--h:22cqw;--r:1.8562"><div class="im"><img src="img/monet-fig1.png?v=2" width="1175" height="633" alt="Figure 1: US banks' net loan charge-off rate peaks above 3 percent in 2009-2010, far above its usual level near 1 percent"></div></div>
 <p class="cap">Net loan charge-offs to total loans, US banks, % · Figure 1</p>
 </div>
 </div>
@@ -128,7 +128,7 @@ html,body{margin:0;background:transparent}
 <p class="h">Banks cut their leverage hard</p>
 <div class="row" style="grid-template-columns:1.2fr .8fr">
 <div class="b" style="--d:.6s;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center">
-<div class="fig" style="--h:25cqw;--r:1.5126"><div class="im"><img src="img/monet-fig2.png?v=1" width="900" height="595" alt="Figure 2: investment banks' leverage ratio rises to about 43 in 2007 and falls to about 22 by 2009, while large and commercial banks' leverage also falls"></div></div>
+<div class="fig" style="--h:25cqw;--r:1.5126"><div class="im"><img src="img/monet-fig2.png?v=2" width="900" height="595" alt="Figure 2: investment banks' leverage ratio rises to about 43 in 2007 and falls to about 22 by 2009, while large and commercial banks' leverage also falls"></div></div>
 <p class="cap">Aggregated leverage ratio (assets over equity), US banks · Figure 2</p>
 </div>
 <div>
@@ -151,7 +151,7 @@ html,body{margin:0;background:transparent}
 <p class="p b" style="--d:3.4s"><strong>The aim:</strong> raise asset prices, lower credit spreads and keep credit flowing to firms.</p>
 </div>
 <div class="b" style="--d:2s;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center">
-<div class="fig" style="--h:25cqw;--r:1.4124"><div class="im"><img src="img/monet-fig3.png?v=1" width="1000" height="708" alt="Figure 3: the Federal Reserve's holdings grow from almost nothing in 2007 to about 4,000 by 2014, led by agency debt and mortgage-backed securities and long-term Treasuries"></div></div>
+<div class="fig" style="--h:25cqw;--r:1.4124"><div class="im"><img src="img/monet-fig3.png?v=2" width="1000" height="708" alt="Figure 3: the Federal Reserve's holdings grow from almost nothing in 2007 to about 4,000 by 2014, led by agency debt and mortgage-backed securities and long-term Treasuries"></div></div>
 <p class="cap">Federal Reserve assets by type, 2007–2016, Cleveland Fed · Figure 3</p>
 </div>
 </div>
@@ -163,8 +163,8 @@ html,body{margin:0;background:transparent}
 <p class="h" style="margin-bottom:.8cqw">Can credit easing soften a <em>financial</em> recession?</p>
 <p class="cite b" style="--d:1.2s;margin-bottom:2cqw">To answer, a model must first match how banks behaved</p>
 <div class="cards" style="width:84%;text-align:left">
-<div class="card b" style="--d:2.2s"><h3>Standard models</h3><p>Banks lever up in a crisis (Gertler &amp; Karadi 2011). The data show the opposite.</p><svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path class="ln dr" pathLength="1" style="--d:2.8s" stroke="var(--grey)" d="M4 26 L70 26 C90 26 100 6 130 6 L196 8"/></svg></div>
-<div class="card b" style="--d:3.6s"><h3 style="color:var(--navy)">This paper</h3><p>Loan defaults force banks to deleverage, as they did in 2007–2009.</p><svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path class="ln" stroke="var(--line)" stroke-dasharray="4 5" stroke-width="2" d="M70 12 L196 12"/><path class="ln dr" pathLength="1" style="--d:4.2s" stroke="var(--navy)" d="M4 12 L70 12 C90 12 100 34 130 34 L196 22"/></svg></div>
+<div class="card b" style="--d:2.2s"><h3>Standard models</h3><p>Banks lever up in a crisis (Gertler &amp; Karadi 2011). The data show the opposite.</p><svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path class="ln dr" pathLength="1" style="--d:2.8s" stroke="var(--c2)" d="M4 26 L70 26 C90 26 100 6 130 6 L196 8"/></svg></div>
+<div class="card b" style="--d:3.6s"><h3 style="color:var(--navy)">This paper</h3><p>Loan defaults force banks to deleverage, as they did in 2007–2009.</p><svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path class="ln" stroke="var(--line)" stroke-dasharray="4 5" stroke-width="2" d="M70 12 L196 12"/><path class="ln dr" pathLength="1" style="--d:4.2s" stroke="var(--c1)" d="M4 12 L70 12 C90 12 100 34 130 34 L196 22"/></svg></div>
 </div>
 </div>
 
@@ -190,7 +190,7 @@ html,body{margin:0;background:transparent}
 <p class="h">The model reproduces the crisis in the banks</p>
 <div class="row fr">
 <div class="b" style="--d:.6s;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center">
-<div class="fig" style="--h:22cqw;--r:1.9153"><div class="im"><img src="img/monet-f5-def-lev.png?v=1" width="701" height="366" alt="Figure 5: after a financial shock the default rate jumps on impact and the banks' leverage ratio falls by about 75 percent; without defaults neither moves"></div></div>
+<div class="fig" style="--h:22cqw;--r:1.9153"><div class="im"><img src="img/monet-f5-def-lev.png?v=2" width="701" height="366" alt="Figure 5: after a financial shock the default rate jumps on impact and the banks' leverage ratio falls by about 75 percent; without defaults neither moves"></div></div>
 <p class="cap">Default rate (p.p.) and bank leverage (%), red: baseline · Figure 5</p>
 </div>
 <div>
@@ -207,7 +207,7 @@ html,body{margin:0;background:transparent}
 <p class="h">Defaults make the recession deeper</p>
 <div class="row fr">
 <div class="b" style="--d:.6s;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center">
-<div class="fig" style="--h:21cqw;--r:2.0293"><div class="im"><img src="img/monet-f5-y-i.png?v=1" width="692" height="341" alt="Figure 5: output falls about 0.75 percent and investment about 6 percent, both more than in the model without defaults"></div></div>
+<div class="fig" style="--h:21cqw;--r:2.0293"><div class="im"><img src="img/monet-f5-y-i.png?v=2" width="692" height="341" alt="Figure 5: output falls about 0.75 percent and investment about 6 percent, both more than in the model without defaults"></div></div>
 <p class="cap">Output and investment, % deviation, red: baseline · Figure 5</p>
 </div>
 <div>
@@ -226,7 +226,7 @@ html,body{margin:0;background:transparent}
 <p class="h">Credit easing does not soften the recession</p>
 <div class="row fr">
 <div class="b" style="--d:.6s;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center">
-<div class="fig" style="--h:22cqw;--r:1.9231"><div class="im"><img src="img/monet-f6-y-assets.png?v=1" width="700" height="364" alt="Figure 6: output follows the same path with and without credit easing, while banks' own assets fall sharply under the large intervention"></div></div>
+<div class="fig" style="--h:22cqw;--r:1.9231"><div class="im"><img src="img/monet-f6-y-assets.png?v=2" width="700" height="364" alt="Figure 6: output follows the same path with and without credit easing, while banks' own assets fall sharply under the large intervention"></div></div>
 <p class="cap">Output and bank assets, % deviation, κ: size of central bank purchases · Figure 6</p>
 </div>
 <div>
@@ -243,7 +243,7 @@ html,body{margin:0;background:transparent}
 <p class="h">Credit subsidies cut defaults, and that works</p>
 <div class="row fr">
 <div class="b" style="--d:.6s;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center">
-<div class="fig" style="--h:22cqw;--r:1.8149"><div class="im"><img src="img/monet-f7-def-y.png?v=1" width="706" height="389" alt="Figure 7: with credit subsidies the rise in the default rate is much smaller and output falls less"></div></div>
+<div class="fig" style="--h:22cqw;--r:1.8149"><div class="im"><img src="img/monet-f7-def-y.png?v=2" width="706" height="389" alt="Figure 7: with credit subsidies the rise in the default rate is much smaller and output falls less"></div></div>
 <p class="cap">Default rate (p.p.) and output (%), θ: size of subsidy · Figure 7</p>
 </div>
 <div>
